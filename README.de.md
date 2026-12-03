@@ -4,6 +4,8 @@
 
 ![PodPanel: PodPanel: Episoden rein, Zusammenfassung-Wörter-Kapitel raus](docs/screenshot-podpanel-de.png)
 
+![PodPanel-Demo: aufnehmen, Transkript und Kapitel, Übersicht, suchen — Schritt für Schritt](docs/demo-podpanel-de.gif)
+
 Web-App, dein **Zusammenfassungs-Panel für lokale Podcasts**: Audio importieren, Transkript diktieren oder einfügen, automatische Zusammenfassung, Schlüsselwörter, Kapitel, SRT/VTT-Export, Volltextsuche und Statistik. Alles bleibt auf deinem Gerät (localStorage). Läuft auf **Mac, PC, iOS und Android** — jeder moderne Browser, installierbar als App. ★ BoduareLabs ©.
 
 ## Funktionen
