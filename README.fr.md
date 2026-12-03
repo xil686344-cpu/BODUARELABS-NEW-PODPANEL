@@ -4,6 +4,8 @@
 
 ![PodPanel: PodPanel : épisodes dedans, résumés-mots-chapitres dehors](docs/screenshot-podpanel-fr.png)
 
+![Démo PodPanel : enregistrez, transcription et chapitres, tableau, cherchez — pas à pas](docs/demo-podpanel-fr.gif)
+
 Web app, ton **panneau récapitulatif pour podcasts locaux** : importe l’audio, dicte ou colle la transcription, obtiens résumé auto, mots-clés, chapitres, export SRT/VTT, recherche plein texte et stats. Tout reste sur ton appareil (localStorage). Tourne sur **Mac, PC, iOS et Android** — tout navigateur moderne, installable comme app. ★ BoduareLabs ©.
 
 ## Fonctionnalités
