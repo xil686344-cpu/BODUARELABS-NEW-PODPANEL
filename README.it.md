@@ -4,6 +4,8 @@
 
 ![PodPanel: PodPanel: episodi dentro, riassunti-parole-capitoli fuori](docs/screenshot-podpanel-it.png)
 
+![Demo PodPanel: registra, trascrizione e capitoli, cruscotto, cerca — passo passo](docs/demo-podpanel-it.gif)
+
 Web app, **pannello riassuntivo per i tuoi podcast locali**: importa audio, detta o incolla la trascrizione, ottieni riassunto automatico, parole chiave, capitoli, export SRT/VTT, ricerca full-text e statistiche. Tutti i dati restano sul tuo dispositivo (localStorage). Gira su **Mac, PC, iOS e Android** — qualsiasi browser moderno, installabile come app. ★ BoduareLabs ©.
 
 ## Funzioni
