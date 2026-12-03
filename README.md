@@ -4,6 +4,8 @@
 
 ![PodPanel: PodPanel: episodes in, summaries-keywords-chapters out](docs/screenshot-podpanel-en.png)
 
+![PodPanel demo: record, transcript and chapters, dashboard, search — step by step](docs/demo-podpanel-en.gif)
+
 Web app, your **summary dashboard for local podcasts**: import audio, dictate or paste the transcript, get automatic summary, keywords, chapters, SRT/VTT export, full-text search and stats. All data stays on your device (localStorage). Runs on **Mac, PC, iOS and Android** — any modern browser, installable as an app. ★ BoduareLabs ©.
 
 ## Features
