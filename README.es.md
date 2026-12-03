@@ -4,6 +4,8 @@
 
 ![PodPanel: PodPanel: episodios dentro, resumen-palabras-capitulos fuera](docs/screenshot-podpanel-es.png)
 
+![Demo PodPanel: graba, transcripción y capítulos, panel, busca — paso a paso](docs/demo-podpanel-es.gif)
+
 Web app, tu **panel de resumen para pódcasts locales**: importa audio, dicta o pega la transcripción, obtén resumen automático, palabras clave, capítulos, exportación SRT/VTT, búsqueda de texto y estadísticas. Todo queda en tu dispositivo (localStorage). Funciona en **Mac, PC, iOS y Android** — cualquier navegador moderno, instalable como app. ★ BoduareLabs ©.
 
 ## Funciones
